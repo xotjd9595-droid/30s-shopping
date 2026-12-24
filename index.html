@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>30초 쇼핑비교 | 매일 생필품 2종, 단가·후기만 30초 비교</title>
+<meta name="description" content="매일 생필품 2종을 단가와 후기 수로 30초 만에 비교합니다. 번호별 비교 카드와 상품 링크를 한곳에 모았습니다.">
+<meta name="robots" content="index,follow">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f3f5f8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0e13" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://xotjd9595-droid.github.io/30s-shopping/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="30초 쇼핑비교">
+<meta property="og:title" content="30초 쇼핑비교">
+<meta property="og:description" content="매일 생필품 2종, 단가·후기만 30초 비교">
+<meta property="og:url" content="https://xotjd9595-droid.github.io/30s-shopping/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="30초 쇼핑비교">
+<meta name="twitter:description" content="매일 생필품 2종, 단가·후기만 30초 비교">
+<style>
+:root{
+  color-scheme:light dark;
+  --bg:#f3f5f8;
+  --surface:#ffffff;
+  --surface-2:#eef2f7;
+  --text:#10131a;
+  --muted:#4a5568;
+  --border:#c9d1dc;
+  --accent:#0a7a52;
+  --accent-ink:#ffffff;
+  --accent-strong:#06593c;
+  --accent-soft:#dcf3e8;
+  --ring:rgba(10,122,82,.35);
+  --warn-bg:#fff3d1;
+  --warn-border:#c98a00;
+  --warn-text:#3a2a00;
+  --shadow:0 1px 2px rgba(16,19,26,.06),0 6px 16px rgba(16,19,26,.07);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#0b0e13;
+    --surface:#151a21;
+    --surface-2:#1c232d;
+    --text:#f3f6fa;
+    --muted:#a9b5c4;
+    --border:#2c3642;
+    --accent:#3ecf9a;
+    --accent-ink:#03150e;
+    --accent-strong:#8ff0cc;
+    --accent-soft:#123528;
+    --ring:rgba(62,207,154,.4);
+    --warn-bg:#2b230f;
+    --warn-border:#b4871c;
+    --warn-text:#ffe9ad;
+    --shadow:0 1px 2px rgba(0,0,0,.5),0 6px 18px rgba(0,0,0,.35);
+  }
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:16px;line-height:1.5;word-break:keep-all;overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+.wrap{max-width:640px;margin:0 auto;padding:14px 14px calc(28px + env(safe-area-inset-bottom))}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.site-header{padding:6px 2px 0}
+.brand-row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+h1{margin:0;font-size:1.6rem;line-height:1.2;font-weight:800;letter-spacing:-0.02em;white-space:nowrap}
+.yt-link{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:6px 12px;border-radius:999px;border:1px solid var(--border);background:var(--surface);color:var(--text);font-size:.82rem;font-weight:700;text-decoration:none;line-height:1}
+.yt-link svg{flex:none;color:var(--accent)}
+.yt-link:hover,.yt-link:focus-visible{border-color:var(--accent);color:var(--accent-strong)}
+.yt-link:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.tagline{margin:6px 0 0;color:var(--muted);font-size:.95rem;font-weight:600}
+.disclosure{margin:12px 0 0;padding:10px 12px;border-radius:12px;background:var(--warn-bg);border:1px solid var(--warn-border);border-left-width:4px;color:var(--warn-text);font-size:.86rem;font-weight:600;line-height:1.45}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+.chip{display:inline-flex;align-items:center;justify-content:center;min-width:52px;min-height:42px;padding:6px 14px;border-radius:999px;border:1.5px solid var(--border);background:var(--surface);color:var(--text);font-size:1rem;font-weight:800;text-decoration:none;line-height:1}
+.chip:hover,.chip:focus-visible{border-color:var(--accent);color:var(--accent-strong);background:var(--accent-soft)}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.lookup{display:flex;gap:8px;margin:10px 0 0}
+.lookup input{flex:1 1 auto;min-width:0;min-height:44px;padding:8px 12px;border-radius:12px;border:1.5px solid var(--border);background:var(--surface);color:var(--text);font:inherit;font-size:16px;line-height:1.2}
+.lookup input::placeholder{color:var(--muted);opacity:1}
+.lookup input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--ring)}
+.lookup button{flex:none;min-height:44px;padding:8px 18px;border:0;border-radius:12px;background:var(--accent);color:var(--accent-ink);font:inherit;font-weight:800;font-size:.95rem;cursor:pointer}
+.lookup button:hover{filter:brightness(1.07)}
+.lookup button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.lookup-msg{margin:6px 2px 0;font-size:.84rem;font-weight:600;color:var(--muted)}
+.lookup-msg:empty{display:none}
+#episodes{display:flex;flex-direction:column;gap:16px;margin-top:12px}
+.episode{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:16px 14px 14px;box-shadow:var(--shadow);scroll-margin-top:12px}
+.episode:target,.episode.flash{outline:3px solid var(--accent);outline-offset:2px}
+.ep-top{display:flex;align-items:center;flex-wrap:wrap;gap:4px 8px}
+.ep-num{display:inline-flex;align-items:center;justify-content:center;padding:3px 10px;border-radius:999px;background:var(--accent);color:var(--accent-ink);font-size:.95rem;font-weight:800;line-height:1.4;letter-spacing:.01em}
+.ep-title{margin:0;font-size:1.18rem;font-weight:800;line-height:1.3;letter-spacing:-0.01em}
+.ep-date{margin:8px 0 0;color:var(--muted);font-size:.8rem;font-weight:600}
+.ep-hook{margin:8px 0 0;padding:8px 10px;border-left:4px solid var(--accent);border-radius:8px;background:var(--accent-soft);color:var(--text);font-size:1.04rem;font-weight:800;line-height:1.4}
+.items{list-style:none;display:flex;flex-direction:column;gap:10px;margin:12px 0 0;padding:0}
+.item{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 8px;align-items:start;padding:12px;border-radius:14px;border:1px solid var(--border);background:var(--surface-2)}
+.item-mark{font-size:1.3rem;line-height:1.25;font-weight:700;color:var(--accent-strong)}
+.item-main{min-width:0}
+.item-name{margin:0;font-size:1.01rem;font-weight:700;line-height:1.42}
+.item-figures{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin-top:8px}
+.price{margin:0;font-size:1.42rem;font-weight:800;line-height:1.2;letter-spacing:-0.02em}
+.unit{margin:0;padding:3px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent-strong);font-size:.88rem;font-weight:800;line-height:1.45;white-space:nowrap}
+.reviews{margin:0;flex-basis:100%;color:var(--muted);font-size:.84rem;font-weight:600}
+.btn{display:flex;align-items:center;justify-content:center;min-height:46px;margin-top:10px;padding:10px 14px;border-radius:12px;background:var(--accent);color:var(--accent-ink);font-size:1rem;font-weight:800;letter-spacing:.01em;text-decoration:none;line-height:1.2}
+.btn:hover{filter:brightness(1.08)}
+.btn:active{transform:translateY(1px)}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.shorts{display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;margin-top:10px;padding:9px 14px;border-radius:12px;border:1.5px solid var(--border);background:transparent;color:var(--text);font-size:.94rem;font-weight:700;text-decoration:none;line-height:1.2}
+.shorts svg{flex:none;color:var(--accent)}
+.shorts:hover,.shorts:focus-visible{border-color:var(--accent);color:var(--accent-strong)}
+.shorts:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.site-footer{margin-top:24px;padding:16px 2px 0;border-top:1px solid var(--border);color:var(--muted);font-size:.82rem;line-height:1.65}
+.site-footer p{margin:0}
+.site-footer .foot-brand{margin-top:8px;font-weight:700;color:var(--text)}
+.site-footer a{color:var(--accent-strong);text-decoration:underline;text-underline-offset:2px}
+@media (min-width:480px){
+  .wrap{padding:20px 20px calc(32px + env(safe-area-inset-bottom))}
+  .episode{padding:20px 18px 16px}
+  .item{padding:14px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="site-header">
+    <div class="brand-row">
+      <h1>30초 쇼핑비교</h1>
+      <a class="yt-link" href="https://www.youtube.com/@30s_shopping" target="_blank" rel="noopener noreferrer sponsored" aria-label="30초 쇼핑비교 유튜브 채널 (새 창)"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 5.2v13.6L19.5 12 8 5.2Z"></path></svg><span>유튜브 채널</span></a>
+    </div>
+    <p class="tagline">매일 생필품 2종, 단가·후기만 30초 비교</p>
+  </header>
+
+  <aside class="disclosure" role="note" aria-label="대가성 고지">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</aside>
+
+  <nav class="jump" aria-label="번호 바로가기">
+    <a class="chip" href="#ep-5" aria-label="#5 바로가기">#5</a>
+    <a class="chip" href="#ep-4" aria-label="#4 바로가기">#4</a>
+    <a class="chip" href="#ep-3" aria-label="#3 바로가기">#3</a>
+    <a class="chip" href="#ep-2" aria-label="#2 바로가기">#2</a>
+    <a class="chip" href="#ep-1" aria-label="#1 바로가기">#1</a>
+  </nav>
+
+  <form class="lookup" id="lookup" role="search" aria-label="번호로 비교 찾기" action="#episodes">
+    <label class="sr-only" for="lookup-input">비교 번호</label>
+    <input id="lookup-input" name="num" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="3" autocomplete="off" enterkeyhint="go" placeholder="번호로 찾기 (예: 3)">
+    <button type="submit">찾기</button>
+  </form>
+  <p class="lookup-msg" id="lookup-msg" role="status" aria-live="polite"></p>
+
+  <main id="episodes">
+<section class="episode" id="ep-5" data-episode="5" aria-labelledby="ep-5-title">
+  <div class="ep-top">
+    <span class="ep-num">#5</span>
+    <h2 class="ep-title" id="ep-5-title">생수 2L × 12병 (총 24L)</h2>
+  </div>
+  <p class="ep-date">2026-12-24 확인 기준 · 변동 가능</p>
+  <p class="ep-hook">100ml당 33원 vs 49원?! (약 1.5배 차이)</p>
+  <ol class="items">
+    <li class="item">
+      <span class="item-mark" aria-hidden="true">①</span>
+      <div class="item-main">
+        <h3 class="item-name">아이시스 8.0 무라벨 ECO, 2L×12개</h3>
+        <div class="item-figures">
+          <p class="price">7,920원</p>
+          <p class="unit">100ml당 33원</p>
+          <p class="reviews">후기 약 10만 개</p>
+        </div>
+        <a class="btn" href="https://link.coupang.com/a/jJ4pc2I0Q0" target="_blank" rel="noopener noreferrer sponsored" aria-label="아이시스 8.0 무라벨 ECO, 2L×12개 상품 보러 가기 (새 창)">상품 보러 가기</a>
+      </div>
+    </li>
+    <li class="item">
+      <span class="item-mark" aria-hidden="true">②</span>
+      <div class="item-main">
+        <h3 class="item-name">제주삼다수 그린 무라벨, 2L×12개</h3>
+        <div class="item-figures">
+          <p class="price">11,790원</p>
+          <p class="unit">100ml당 49원</p>
+          <p class="reviews">후기 약 122만 개</p>
+        </div>
+        <a class="btn" href="https://link.coupang.com/a/jJ4lmDibL2" target="_blank" rel="noopener noreferrer sponsored" aria-label="제주삼다수 그린 무라벨, 2L×12개 상품 보러 가기 (새 창)">상품 보러 가기</a>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<section class="episode" id="ep-4" data-episode="4" aria-labelledby="ep-4-title">
+  <div class="ep-top">
+    <span class="ep-num">#4</span>
+    <h2 class="ep-title" id="ep-4-title">액체 세탁세제</h2>
+  </div>
+  <p class="ep-date">2026-12-24 확인 기준 · 변동 가능</p>
+  <p class="ep-hook">100ml당 110원 vs 496원?! (약 4.5배 차이)</p>
+  <ol class="items">
+    <li class="item">
+      <span class="item-mark" aria-hidden="true">①</span>
+      <div class="item-main">
+        <h3 class="item-name">탐사 파워워시 본품, 2.5L×4개(10L)</h3>
+        <div class="item-figures">
+          <p class="price">10,990원</p>
+          <p class="unit">100ml당 110원</p>
+          <p class="reviews">후기 약 27만 개</p>
+        </div>
+        <a class="btn" href="https://link.coupang.com/a/jJvUDNR4Sa" target="_blank" rel="noopener noreferrer sponsored" aria-label="탐사 파워워시 본품, 2.5L×4개(10L) 상품 보러 가기 (새 창)">상품 보러 가기</a>
+      </div>
+    </li>
+    <li class="item">
+      <span class="item-mark" aria-hidden="true">②</span>
+      <div class="item-main">
+        <h3 class="item-name">퍼실 딥클린 라벤더젤 맥스 리필, 1.8L×2개(3.6L)</h3>
+        <div class="item-figures">
+          <p class="price">17,840원</p>
+          <p class="unit">100ml당 496원</p>
+          <p class="reviews">후기 약 1만 5천 개</p>
+        </div>
+        <a class="btn" href="https://link.coupang.com/a/jJvWAKTwBg" target="_blank" rel="noopener noreferrer sponsored" aria-label="퍼실 딥클린 라벤더젤 맥스 리필, 1.8L×2개(3.6L) 상품 보러 가기 (새 창)">상품 보러 가기</a>
+      </div>
+    </li>
+  </ol>
+  <a class="shorts" href="https://youtube.com/shorts/OKvY9KVZW7E" target="_blank" rel="noopener noreferrer sponsored" aria-label="#4 비교 영상 보기 (새 창)"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 5.2v13.6L19.5 12 8 5.2Z"></path></svg><span>비교 영상 보기</span></a>
+</section>
+
+<section class="episode" id="ep-3" data-episode="3" aria-labelledby="ep-3-title">
+  <div class="ep-top">
+    <span class="ep-num">#3</span>
+    <h2 class="ep-title" id="ep-3-title">화장지 3겹 30롤</h2>
+  </div>
+  <p class="ep-date">2026-12-23 확인 기준 · 변동 가능</p>
+  <p class="ep-hook">10m당 133원 vs 266원?! (정확히 2배 차이)</p>
+  <ol class="items">
+    <li class="item">
+      <span class="item-mark" aria-hidden="true">①</span>
+      <div class="item-main">
+        <h3 class="item-name">코멧 순백 3겹 30m×30롤</h3>
+        <div class="item-figures">
+          <p class="price">11,990원</p>
+          <p class="unit">10m당 133원</p>
+          <p class="reviews">후기 약 97만 개</p>
+        </div>
+        <a class="btn" href="https://link.coupang.com/a/jHQy1jIeLA" target="_blank" rel="noopener noreferrer sponsored" aria-label="코멧 순백 3겹 30m×30롤 상품 보러 가기 (새 창)">상품 보러 가기</a>
+      </div>
+    </li>
+    <li class="item">
+      <span class="item-mark" aria-hidden="true">②</span>
+      <div class="item-main">
+        <h3 class="item-name">크리넥스 천연펄프 3겹 27m×30롤</h3>
+        <div class="item-figures">
+          <p class="price">21,570원</p>
+          <p class="unit">10m당 266원</p>
+          <p class="reviews">후기 약 33만 개</p>
+        </div>
+        <a class="btn" href="https://link.coupang.com/a/jHQAl7gZNI" target="_blank" rel="noopener noreferrer sponsored" aria-label="크리넥스 천연펄프 3겹 27m×30롤 상품 보러 가기 (새 창)">상품 보러 가기</a>
+      </div>
+    </li>
+  </ol>
+  <a class="shorts" href="https://youtube.com/shorts/IGvifUmBg8w" target="_blank" rel="noopener noreferrer sponsored" aria-label="#3 비교 영상 보기 (새 창)"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 5.2v13.6L19.5 12 8 5.2Z"></path></svg><span>비교 영상 보기</span></a>
+</section>
+
+<section class="episode" id="ep-2" data-episode="2" aria-labelledby="ep-2-title">
+  <div class="ep-top">
+    <span class="ep-num">#2</span>
+    <h2 class="ep-title" id="ep-2-title">물티슈 100매 × 10팩</h2>
+  </div>
+  <p class="ep-date">2026-12-22 확인 기준 · 변동 가능</p>
+  <p class="ep-hook">1매당 7원 vs 13원?! (약 1.9배 차이)</p>
+  <ol class="items">
+    <li class="item">
+      <span class="item-mark" aria-hidden="true">①</span>
+      <div class="item-main">
+        <h3 class="item-name">블루나 본 퓨어 40g 100매×10팩</h3>
+        <div class="item-figures">
+          <p class="price">7,080원</p>
+          <p class="unit">1매당 7.08원</p>
+          <p class="reviews">후기 30,716개</p>
+        </div>
+        <a class="btn" href="https://link.coupang.com/a/jGb68XIGTA" target="_blank" rel="noopener noreferrer sponsored" aria-label="블루나 본 퓨어 40g 100매×10팩 상품 보러 가기 (새 창)">상품 보러 가기</a>
+      </div>
+    </li>
+    <li class="item">
+      <span class="item-mark" aria-hidden="true">②</span>
+      <div class="item-main">
+        <h3 class="item-name">베베숲 오리진 50g 100매×10팩</h3>
+        <div class="item-figures">
+          <p class="price">13,400원</p>
+          <p class="unit">1매당 13.4원</p>
+          <p class="reviews">후기 110,135개</p>
+        </div>
+        <a class="btn" href="https://link.coupang.com/a/jGccN7j1LU" target="_blank" rel="noopener noreferrer sponsored" aria-label="베베숲 오리진 50g 100매×10팩 상품 보러 가기 (새 창)">상품 보러 가기</a>
+      </div>
+    </li>
+  </ol>
+  <a class="shorts" href="https://youtube.com/shorts/IwaPACQLEMI" target="_blank" rel="noopener noreferrer sponsored" aria-label="#2 비교 영상 보기 (새 창)"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 5.2v13.6L19.5 12 8 5.2Z"></path></svg><span>비교 영상 보기</span></a>
+</section>
+
+<section class="episode" id="ep-1" data-episode="1" aria-labelledby="ep-1-title">
+  <div class="ep-top">
+    <span class="ep-num">#1</span>
+    <h2 class="ep-title" id="ep-1-title">핫팩 30개입</h2>
+  </div>
+  <p class="ep-date">2026-12-21 확인 기준 · 변동 가능</p>
+  <p class="ep-hook">그램당 약 28% 차이?!</p>
+  <ol class="items">
+    <li class="item">
+      <span class="item-mark" aria-hidden="true">①</span>
+      <div class="item-main">
+        <h3 class="item-name">해피데이 포켓형 대용량 150g×30개</h3>
+        <div class="item-figures">
+          <p class="price">12,790원</p>
+          <p class="unit">g당 약 2.8원</p>
+          <p class="reviews">후기 63,075개</p>
+        </div>
+        <a class="btn" href="https://link.coupang.com/a/jEEAAd2V3Y" target="_blank" rel="noopener noreferrer sponsored" aria-label="해피데이 포켓형 대용량 150g×30개 상품 보러 가기 (새 창)">상품 보러 가기</a>
+      </div>
+    </li>
+    <li class="item">
+      <span class="item-mark" aria-hidden="true">②</span>
+      <div class="item-main">
+        <h3 class="item-name">탐사 프리미엄 포켓용 90g×30개</h3>
+        <div class="item-figures">
+          <p class="price">10,690원</p>
+          <p class="unit">g당 약 4.0원</p>
+          <p class="reviews">후기 1,833개</p>
+        </div>
+        <a class="btn" href="https://link.coupang.com/a/jEEJiLdCo0" target="_blank" rel="noopener noreferrer sponsored" aria-label="탐사 프리미엄 포켓용 90g×30개 상품 보러 가기 (새 창)">상품 보러 가기</a>
+      </div>
+    </li>
+  </ol>
+  <a class="shorts" href="https://youtube.com/shorts/7-0_-cBaT1Q" target="_blank" rel="noopener noreferrer sponsored" aria-label="#1 비교 영상 보기 (새 창)"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 5.2v13.6L19.5 12 8 5.2Z"></path></svg><span>비교 영상 보기</span></a>
+</section>
+  </main>
+
+  <footer class="site-footer">
+    <p>가격·재고·후기 수는 각 확인 시점 기준이며 변동될 수 있습니다. 공식 스펙과 상품평 집계 기준으로 비교합니다.</p>
+    <p class="foot-brand">30초 쇼핑비교 · <a href="https://www.youtube.com/@30s_shopping" target="_blank" rel="noopener noreferrer sponsored">유튜브 채널</a></p>
+  </footer>
+</div>
+<script id="episodes-data" type="application/json">{"episodes":[{"id":5,"title":"생수 2L × 12병 (총 24L)","checked":"2026-12-24","hook":"100ml당 33원 vs 49원?! (약 1.5배 차이)","shorts":null,"items":[{"name":"아이시스 8.0 무라벨 ECO, 2L×12개","price":"7,920원","unit":"100ml당 33원","reviews":"후기 약 10만 개","url":"https://link.coupang.com/a/jJ4pc2I0Q0"},{"name":"제주삼다수 그린 무라벨, 2L×12개","price":"11,790원","unit":"100ml당 49원","reviews":"후기 약 122만 개","url":"https://link.coupang.com/a/jJ4lmDibL2"}]},{"id":4,"title":"액체 세탁세제","checked":"2026-12-24","hook":"100ml당 110원 vs 496원?! (약 4.5배 차이)","shorts":"https://youtube.com/shorts/OKvY9KVZW7E","items":[{"name":"탐사 파워워시 본품, 2.5L×4개(10L)","price":"10,990원","unit":"100ml당 110원","reviews":"후기 약 27만 개","url":"https://link.coupang.com/a/jJvUDNR4Sa"},{"name":"퍼실 딥클린 라벤더젤 맥스 리필, 1.8L×2개(3.6L)","price":"17,840원","unit":"100ml당 496원","reviews":"후기 약 1만 5천 개","url":"https://link.coupang.com/a/jJvWAKTwBg"}]},{"id":3,"title":"화장지 3겹 30롤","checked":"2026-12-23","hook":"10m당 133원 vs 266원?! (정확히 2배 차이)","shorts":"https://youtube.com/shorts/IGvifUmBg8w","items":[{"name":"코멧 순백 3겹 30m×30롤","price":"11,990원","unit":"10m당 133원","reviews":"후기 약 97만 개","url":"https://link.coupang.com/a/jHQy1jIeLA"},{"name":"크리넥스 천연펄프 3겹 27m×30롤","price":"21,570원","unit":"10m당 266원","reviews":"후기 약 33만 개","url":"https://link.coupang.com/a/jHQAl7gZNI"}]},{"id":2,"title":"물티슈 100매 × 10팩","checked":"2026-12-22","hook":"1매당 7원 vs 13원?! (약 1.9배 차이)","shorts":"https://youtube.com/shorts/IwaPACQLEMI","items":[{"name":"블루나 본 퓨어 40g 100매×10팩","price":"7,080원","unit":"1매당 7.08원","reviews":"후기 30,716개","url":"https://link.coupang.com/a/jGb68XIGTA"},{"name":"베베숲 오리진 50g 100매×10팩","price":"13,400원","unit":"1매당 13.4원","reviews":"후기 110,135개","url":"https://link.coupang.com/a/jGccN7j1LU"}]},{"id":1,"title":"핫팩 30개입","checked":"2026-12-21","hook":"그램당 약 28% 차이?!","shorts":"https://youtube.com/shorts/7-0_-cBaT1Q","items":[{"name":"해피데이 포켓형 대용량 150g×30개","price":"12,790원","unit":"g당 약 2.8원","reviews":"후기 63,075개","url":"https://link.coupang.com/a/jEEAAd2V3Y"},{"name":"탐사 프리미엄 포켓용 90g×30개","price":"10,690원","unit":"g당 약 4.0원","reviews":"후기 1,833개","url":"https://link.coupang.com/a/jEEJiLdCo0"}]}]}</script>
+<script>
+(function () {
+  'use strict';
+  var form = document.getElementById('lookup');
+  var input = document.getElementById('lookup-input');
+  var msg = document.getElementById('lookup-msg');
+  if (!form || !input) return;
+  function setMsg(text) { if (msg) msg.textContent = text; }
+  function jumpTo(raw) {
+    var n = parseInt(String(raw).replace(/[^0-9]/g, ''), 10);
+    if (!n) { setMsg('번호를 입력해 주세요. 예: 3'); return; }
+    var el = document.getElementById('ep-' + n);
+    if (!el) { setMsg('#' + n + ' 번 비교는 아직 없습니다.'); return; }
+    setMsg('');
+    if (el.scrollIntoView) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    el.classList.remove('flash');
+    void el.offsetWidth;
+    el.classList.add('flash');
+    window.setTimeout(function () { el.classList.remove('flash'); }, 1800);
+    if (window.history && history.replaceState) history.replaceState(null, '', '#ep-' + n);
+    if (input.blur) input.blur();
+  }
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    jumpTo(input.value);
+  });
+})();
+</script>
+</body>
+</html>
