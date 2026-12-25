@@ -10,6 +10,29 @@
   },
   "episodes": [
     {
+      "id": 6,
+      "title": "즉석밥 210g × 24개 (총 5.04kg)",
+      "checked": "2026-12-25",
+      "hook": "100g당 433원 vs 528원?! (약 1.2배 차이)",
+      "shorts": "https://youtube.com/shorts/KRjx9eSBx3w",
+      "items": [
+        {
+          "name": "오뚜기 맛있는 오뚜기밥 흰밥, 210g×24개",
+          "price": "21,810원",
+          "unit": "100g당 433원",
+          "reviews": "후기 약 90만 개 · 로켓배송",
+          "url": "https://link.coupang.com/a/jLbeMVugKG"
+        },
+        {
+          "name": "CJ제일제당 햇반 백미밥, 210g×24개",
+          "price": "26,600원",
+          "unit": "100g당 528원",
+          "reviews": "로켓프레시 · 1개 약 1,108원",
+          "url": "https://link.coupang.com/a/jLbc0ZEcfc"
+        }
+      ]
+    },
+    {
       "id": 5,
       "title": "생수 2L × 12병 (총 24L)",
       "checked": "2026-12-24",
