@@ -10,6 +10,29 @@
   },
   "episodes": [
     {
+      "id": 7,
+      "title": "섬유유연제 리필 1.6L × 4개 (총 6.4L)",
+      "checked": "2026-12-25",
+      "hook": "100ml당 304원 vs 440원?! (약 1.45배 차이)",
+      "shorts": "https://youtube.com/shorts/vAKsDy1QBvc",
+      "items": [
+        {
+          "name": "피죤 고농축 강력탈취 오리지널 섬유유연제 로맨틱 플라워 리필, 1.6L×4개",
+          "price": "19,480원",
+          "unit": "100ml당 304원",
+          "reviews": "1개 4,870원 · 역대 최저가 · 로켓배송",
+          "url": "https://link.coupang.com/a/jLJjoPrsSi"
+        },
+        {
+          "name": "다우니 탈취파워 초고농축 섬유유연제 목련과베리 리필, 1.6L×4개",
+          "price": "28,130원",
+          "unit": "100ml당 440원",
+          "reviews": "1개 약 7,033원 · 7일 지속 탈취파워 · 로켓배송",
+          "url": "https://link.coupang.com/a/jLJhLyxfZQ"
+        }
+      ]
+    },
+    {
       "id": 6,
       "title": "즉석밥 210g × 24개 (총 5.04kg)",
       "checked": "2026-12-25",
