@@ -10,6 +10,29 @@
   },
   "episodes": [
     {
+      "id": 8,
+      "title": "치약 (2080 vs 가그린)",
+      "checked": "2026-12-26",
+      "hook": "100g당 993원 vs 2,750원?! (약 2.8배 차이)",
+      "shorts": "https://youtube.com/shorts/tn3wxIHMC3Q",
+      "items": [
+        {
+          "name": "2080 시그니처토탈 그린치약, 125g×12개 (총 1,500g)",
+          "price": "14,890원",
+          "unit": "100g당 993원",
+          "reviews": "판매자배송 · 1개 약 1,241원",
+          "url": "https://link.coupang.com/a/jMPwC6O2Mu"
+        },
+        {
+          "name": "가그린 후레쉬 브레스 치약 스피아민트, 120g×3개 (총 360g)",
+          "price": "9,900원",
+          "unit": "100g당 2,750원",
+          "reviews": "로켓배송 · 1개 3,300원",
+          "url": "https://link.coupang.com/a/jMPuXKW6yO"
+        }
+      ]
+    },
+    {
       "id": 7,
       "title": "섬유유연제 리필 1.6L × 4개 (총 6.4L)",
       "checked": "2026-12-25",
