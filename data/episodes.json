@@ -10,6 +10,29 @@
   },
   "episodes": [
     {
+      "id": 9,
+      "title": "주방세제 리필 (탐사 6L vs 세이프 3L)",
+      "checked": "2026-12-26",
+      "hook": "100ml당 167원 vs 476원?! (약 2.85배 차이)",
+      "shorts": "https://youtube.com/shorts/FCGO8Kycbpg",
+      "items": [
+        {
+          "name": "탐사 주방세제 리필, 2L×3개 (총 6L)",
+          "price": "9,990원",
+          "unit": "100ml당 167원",
+          "reviews": "로켓배송 · 1개 3,330원",
+          "url": "https://link.coupang.com/a/jNnEB8Q2zk"
+        },
+        {
+          "name": "세이프 천연미네랄 주방세제 오리지널 리필, 1L×3개 (총 3L)",
+          "price": "14,280원",
+          "unit": "100ml당 476원",
+          "reviews": "로켓배송 · 1개 4,760원",
+          "url": "https://link.coupang.com/a/jNnFZckpu8"
+        }
+      ]
+    },
+    {
       "id": 8,
       "title": "치약 (2080 vs 가그린)",
       "checked": "2026-12-26",
