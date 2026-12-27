@@ -10,6 +10,29 @@
   },
   "episodes": [
     {
+      "id": 11,
+      "title": "핸드워시 리필 4L (비앙카 vs 크리넥스)",
+      "checked": "2026-12-27",
+      "hook": "100ml당 210원 vs 316원?! (약 1.5배 차이)",
+      "shorts": "https://youtube.com/shorts/nv-g5G_qv-g",
+      "items": [
+        {
+          "name": "비앙카 거품비누 핸드워시 손세정제 대용량 리필, 4L×1통 (총 4,000ml)",
+          "price": "8,400원",
+          "unit": "100ml당 210원",
+          "reviews": "판매자배송 · 1L당 2,100원",
+          "url": "https://link.coupang.com/a/jO2VPdLXs4"
+        },
+        {
+          "name": "크리넥스 99 플러스 핸드워시 리필 허브파우더, 4L×1통 (총 4,000ml)",
+          "price": "12,650원",
+          "unit": "100ml당 316원",
+          "reviews": "로켓배송 · 1L당 3,163원",
+          "url": "https://link.coupang.com/a/jO2T7MoEBU"
+        }
+      ]
+    },
+    {
       "id": 10,
       "title": "키친타올 3겹 (코멧 960매 vs 크리넥스 560매)",
       "checked": "2026-12-27",
