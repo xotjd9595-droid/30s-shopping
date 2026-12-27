@@ -10,6 +10,29 @@
   },
   "episodes": [
     {
+      "id": 10,
+      "title": "키친타올 3겹 (코멧 960매 vs 크리넥스 560매)",
+      "checked": "2026-12-27",
+      "hook": "100매당 572원 vs 1,250원?! (약 2.2배 차이)",
+      "shorts": "https://youtube.com/shorts/86dhHNokmhc",
+      "items": [
+        {
+          "name": "코멧 깨끗한 천연펄프 키친타올 롤형 3겹, 160매×6롤 (총 960매)",
+          "price": "5,490원",
+          "unit": "100매당 572원",
+          "reviews": "로켓배송 · 1롤 915원",
+          "url": "https://link.coupang.com/a/jOuzCKQqiG"
+        },
+        {
+          "name": "크리넥스 안심 3겹 키친타올, 140매×4롤 (총 560매)",
+          "price": "7,000원",
+          "unit": "100매당 1,250원",
+          "reviews": "로켓배송 · 1롤 1,750원",
+          "url": "https://link.coupang.com/a/jOuAURjh0K"
+        }
+      ]
+    },
+    {
       "id": 9,
       "title": "주방세제 리필 (탐사 6L vs 세이프 3L)",
       "checked": "2026-12-26",
