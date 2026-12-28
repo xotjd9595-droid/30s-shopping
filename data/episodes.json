@@ -10,6 +10,29 @@
   },
   "episodes": [
     {
+      "id": 12,
+      "title": "니트 보풀제거기 (필립스 건전지식 vs 커버원 C타입 충전식)",
+      "checked": "2026-12-28",
+      "hook": "건전지식 12,900원 vs C타입 충전 16,290원 (3,390원 차이)",
+      "shorts": "https://youtube.com/shorts/AlHrKA3DIz8",
+      "items": [
+        {
+          "name": "필립스 보풀제거기 GC-026 블루, AA 건전지 2개 포함 (3중날)",
+          "price": "12,900원",
+          "unit": "최대 8,800회/분 · 절삭면적 13cm",
+          "reviews": "로켓배송 · 건전지식",
+          "url": "https://link.coupang.com/a/jP9dIguBhI"
+        },
+        {
+          "name": "커버원 프리미엄 보풀제거기 세탁소용 6중날 충전식 대용량 LED, 화이트, YM15",
+          "price": "16,290원",
+          "unit": "C타입 충전 · 6중날",
+          "reviews": "로켓배송 · LED 잔량 표시창",
+          "url": "https://link.coupang.com/a/jP9msiOM1s"
+        }
+      ]
+    },
+    {
       "id": 11,
       "title": "핸드워시 리필 4L (비앙카 vs 크리넥스)",
       "checked": "2026-12-27",
