@@ -10,6 +10,29 @@
   },
   "episodes": [
     {
+      "id": 13,
+      "title": "충전식 손난로 (누아트 단일형 5000mAh vs 듀얼 마그네틱 6000mAh 2개)",
+      "checked": "2026-12-29",
+      "hook": "한 개 9,410원 vs 두 개 세트 15,000원 (5,590원 차이)",
+      "shorts": "https://youtube.com/shorts/9xoa-O0rKTM",
+      "items": [
+        {
+          "name": "누아트 충전식 양면발열 손난로 보조배터리 5000mAh C타입 (단일형 1개, 핑크 옵션 새 상품 기준)",
+          "price": "9,410원",
+          "unit": "양면 발열 · C타입 충전 · 5000mAh",
+          "reviews": "로켓배송 · 보조배터리 겸용",
+          "url": "https://link.coupang.com/a/jRO2cfF93I"
+        },
+        {
+          "name": "누아트 듀얼 마그네틱 양손 손난로 6000mAh, 아이보리 (분리형 2개)",
+          "price": "15,000원",
+          "unit": "마그네틱 결합 · 떼서 양손 사용 · C타입",
+          "reviews": "로켓배송 · 6000mAh",
+          "url": "https://link.coupang.com/a/jROZXrBtOS"
+        }
+      ]
+    },
+    {
       "id": 12,
       "title": "니트 보풀제거기 (필립스 건전지식 vs 커버원 C타입 충전식)",
       "checked": "2026-12-28",
