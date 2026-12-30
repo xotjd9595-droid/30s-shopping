@@ -10,6 +10,29 @@
   },
   "episodes": [
     {
+      "id": 14,
+      "title": "65W GaN 3포트 멀티충전기 (홈플래닛 일반형 vs 팬톤 접지형)",
+      "checked": "2026-12-30",
+      "hook": "일반형 13,630원 vs 접지형 19,900원 (6,270원 차이)",
+      "shorts": "https://youtube.com/shorts/vCO_ifwUWhg",
+      "items": [
+        {
+          "name": "홈플래닛 GaN PD PPS 65W 3포트 초고속 멀티충전기 + C to C 케이블 세트, 화이트, 1세트",
+          "price": "13,630원",
+          "unit": "65W · C 2 + A 1 · 일반형 · 1.5m C to C 케이블 포함",
+          "reviews": "로켓배송 · 동시 45W+18W급",
+          "url": "https://link.coupang.com/a/jTs5ln5fHg"
+        },
+        {
+          "name": "팬톤 접지형 GaN PPS 65W 3포트 디스플레이 초고속 멀티충전기 PD65WGN, 1개, 스카이",
+          "price": "19,900원",
+          "unit": "65W · C 2 + A 1 · 접지형(3핀) · 100W LED 표시 케이블 세트",
+          "reviews": "판매자로켓 · 누설전류 방지 · 옵션 구성 확인",
+          "url": "https://link.coupang.com/a/jTtiNXBEFU"
+        }
+      ]
+    },
+    {
       "id": 13,
       "title": "충전식 손난로 (누아트 단일형 5000mAh vs 듀얼 마그네틱 6000mAh 2개)",
       "checked": "2026-12-29",
