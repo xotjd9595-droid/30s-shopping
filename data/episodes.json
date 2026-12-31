@@ -10,6 +10,29 @@
   },
   "episodes": [
     {
+      "id": 15,
+      "title": "미니 가습기 (르젠 듀웰 미니 0.7L vs 홈플래닛 4L RD210)",
+      "checked": "2026-12-31",
+      "hook": "0.7L 17,860원 vs 4L 23,690원 (5,830원 차이 · 100ml당 2,551원 vs 592원)",
+      "shorts": "https://youtube.com/shorts/3vW7L2L_dSs",
+      "items": [
+        {
+          "name": "르젠 듀웰 미니 0.7L 무드등 초음파 가습기, 릴리화이트, LZHD-MM100",
+          "price": "17,860원",
+          "unit": "0.7L · 최대 45ml/h · 3단 무드등 · USB-C 전원 · 130×130×104mm",
+          "reviews": "로켓배송",
+          "url": "https://link.coupang.com/a/jU8fSAsQJo"
+        },
+        {
+          "name": "홈플래닛 초음파 가습기 4L, RD210/화이트",
+          "price": "23,690원",
+          "unit": "4L · 최대 300ml/h · 최대 16시간 · 타이머 · 7색 무드등 · 상부급수",
+          "reviews": "로켓배송",
+          "url": "https://link.coupang.com/a/jU8hFEHQ4q"
+        }
+      ]
+    },
+    {
       "id": 14,
       "title": "65W GaN 3포트 멀티충전기 (홈플래닛 일반형 vs 팬톤 접지형)",
       "checked": "2026-12-30",
