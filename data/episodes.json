@@ -10,6 +10,29 @@
   },
   "episodes": [
     {
+      "id": 16,
+      "title": "차량용 맥세이프 거치대 (로랜텍 맥착 RM-11 vs 신지모루 M-Circle)",
+      "checked": "2027-01-01",
+      "hook": "16,610원 vs 18,900원 (2,290원 차이 · 둘 다 15W)",
+      "shorts": "https://youtube.com/shorts/M__WN1H3Zd0",
+      "items": [
+        {
+          "name": "로랜텍 맥착 고속 무선충전 차량용 핸드폰 맥세이프 거치대, 혼합색상, rorentech",
+          "price": "16,610원",
+          "unit": "15W · 송풍구 클립 · 맥세이프 자석 · 맥세이프 링 포함 · USB-C · LED 표시등",
+          "reviews": "판매자로켓",
+          "url": "https://link.coupang.com/a/jVf06CU6A8"
+        },
+        {
+          "name": "신지모루 LED 8색 앰비언트 맥세이프 차량용 고속 무선충전 거치대, 블랙, M-Circle",
+          "price": "18,900원",
+          "unit": "15W · Qi 인증 · FOD 센서 · 8색 LED 앰비언트 · 온도보호 · 송풍구 클립 · USB-C",
+          "reviews": "로켓배송",
+          "url": "https://link.coupang.com/a/jVfXR1lGzA"
+        }
+      ]
+    },
+    {
       "id": 15,
       "title": "미니 가습기 (르젠 듀웰 미니 0.7L vs 홈플래닛 4L RD210)",
       "checked": "2026-12-31",
