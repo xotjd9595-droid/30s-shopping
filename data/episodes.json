@@ -1,9 +1,12 @@
 {
   "site": {
     "name": "30초 쇼핑비교",
-    "tagline": "매일 생필품 2종, 단가·후기만 30초 비교",
+    "tagline": "매일 살림·IT 꿀템 2종, 스펙·가격만 30초 비교",
     "youtubeUrl": "https://www.youtube.com/@30s_shopping",
-    "youtubeLabel": "유튜브 채널",
+    "youtubeLabel": "유튜브",
+    "tiktokUrl": "https://www.tiktok.com/@30s_shopping",
+    "tiktokLabel": "틱톡",
+    "handle": "@30s_shopping",
     "pageUrl": "https://xotjd9595-droid.github.io/30s-shopping/",
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
     "footerNote": "가격·재고·후기 수는 각 확인 시점 기준이며 변동될 수 있습니다. 공식 스펙과 상품평 집계 기준으로 비교합니다."
