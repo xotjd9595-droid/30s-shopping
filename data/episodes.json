@@ -13,6 +13,29 @@
   },
   "episodes": [
     {
+      "id": 17,
+      "title": "10000mAh 보조배터리 (팬톤 PGB-20 일체형 케이블 vs 로랜텍 WS-T159P 맥세이프 스탠드)",
+      "checked": "2027-01-01",
+      "hook": "18,900원 vs 24,900원 (6,000원 차이 · 둘 다 10,000mAh 38.5Wh)",
+      "shorts": "https://youtube.com/shorts/o75KD-bU7nU",
+      "items": [
+        {
+          "name": "팬톤 PD 22.5W 고속충전 대용량 케이블 일체형 보조배터리 10000mAh",
+          "price": "18,900원",
+          "unit": "일체형 케이블 C타입·라이트닝 8핀 · 22.5W · C+A 포트 · 185g · 잔량 표시",
+          "reviews": "로켓배송",
+          "url": "https://link.coupang.com/a/jXlDd7mB9E"
+        },
+        {
+          "name": "로랜텍 스탠드 고속 무선충전 맥세이프 보조배터리 10000mAh, WS-T159P, 화이트",
+          "price": "24,900원",
+          "unit": "맥세이프 무선 15W · 스탠드 · 유선 20W · C타입 1포트 · 278g",
+          "reviews": "로켓배송",
+          "url": "https://link.coupang.com/a/jXlFmg9FMy"
+        }
+      ]
+    },
+    {
       "id": 16,
       "title": "차량용 맥세이프 거치대 (로랜텍 맥착 RM-11 vs 신지모루 M-Circle)",
       "checked": "2027-01-01",
