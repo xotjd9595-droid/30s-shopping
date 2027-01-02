@@ -1,4 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#0a7a52"/>
-  <text x="32" y="43" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="30" font-weight="800" fill="#ffffff">30</text>
+  <rect width="64" height="64" rx="15" fill="#ffffff"/>
+  <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="14.25" fill="none" stroke="#E2E7EF" stroke-width="1.5"/>
+  <rect x="5.5" y="9" width="11" height="6" rx="3" fill="#E63946"/>
+  <rect x="19.5" y="9" width="11" height="6" rx="3" fill="#FFC40C"/>
+  <rect x="33.5" y="9" width="11" height="6" rx="3" fill="#2EC466"/>
+  <rect x="47.5" y="9" width="11" height="6" rx="3" fill="#2185F4"/>
+  <text x="32" y="46" text-anchor="middle" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Liberation Sans', 'Malgun Gothic', sans-serif" font-size="30" font-weight="800" fill="#3A261C">30</text>
+  <rect x="17" y="51" width="13" height="4" rx="2" fill="#E63946"/>
+  <rect x="34" y="51" width="13" height="4" rx="2" fill="#2185F4"/>
 </svg>

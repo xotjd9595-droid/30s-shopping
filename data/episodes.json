@@ -4,8 +4,6 @@
     "tagline": "매일 살림·IT 꿀템 2종, 스펙·가격만 30초 비교",
     "youtubeUrl": "https://www.youtube.com/@30s_shopping",
     "youtubeLabel": "유튜브",
-    "tiktokUrl": "https://www.tiktok.com/@30s_shopping",
-    "tiktokLabel": "틱톡",
     "handle": "@30s_shopping",
     "pageUrl": "https://xotjd9595-droid.github.io/30s-shopping/",
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
@@ -24,6 +22,7 @@
           "price": "11,570원",
           "unit": "HDMI 4K · USB-C PD 100W · USB-A 3.0 5Gbps 1개 + USB 2.0 2개 · 알루미늄 · 10cm 일체형 케이블",
           "reviews": "로켓배송",
+          "image": "images/ep19-1.jpg",
           "url": "https://link.coupang.com/a/jY0ATacMs8"
         },
         {
@@ -31,6 +30,7 @@
           "price": "37,000원",
           "unit": "HDMI 2.0 4K 60Hz · 기가비트 랜 1Gbps · SD/microSD · USB-A 3.0 5Gbps×3 · PD 100W(노트북 87W) · 80g",
           "reviews": "로켓배송",
+          "image": "images/ep19-2.jpg",
           "url": "https://link.coupang.com/a/jY0DsWrSlU"
         }
       ]
@@ -47,6 +47,7 @@
           "price": "16,690원",
           "unit": "스틱·핸디 2in1 · 흡입력 15,000Pa · 50W · 900g · 워셔블 HEPA 필터 · 흡입 전용",
           "reviews": "로켓배송",
+          "image": "images/ep18-1.jpg",
           "url": "https://link.coupang.com/a/jYsyYQJLUa"
         },
         {
@@ -54,6 +55,7 @@
           "price": "26,900원",
           "unit": "에어건 겸용(최대 풍속 47.9m/s) · 흡입력 5,500Pa · 60W · 356g · 2,000mAh×2 · 최대 30분 · USB C타입 충전",
           "reviews": "로켓배송",
+          "image": "images/ep18-2.jpg",
           "url": "https://link.coupang.com/a/jYsG4kFK9c"
         }
       ]
@@ -70,6 +72,7 @@
           "price": "18,900원",
           "unit": "일체형 케이블 C타입·라이트닝 8핀 · 22.5W · C+A 포트 · 185g · 잔량 표시",
           "reviews": "로켓배송",
+          "image": "images/ep17-1.jpg",
           "url": "https://link.coupang.com/a/jXlDd7mB9E"
         },
         {
@@ -77,6 +80,7 @@
           "price": "24,900원",
           "unit": "맥세이프 무선 15W · 스탠드 · 유선 20W · C타입 1포트 · 278g",
           "reviews": "로켓배송",
+          "image": "images/ep17-2.jpg",
           "url": "https://link.coupang.com/a/jXlFmg9FMy"
         }
       ]
@@ -93,6 +97,7 @@
           "price": "16,610원",
           "unit": "15W · 송풍구 클립 · 맥세이프 자석 · 맥세이프 링 포함 · USB-C · LED 표시등",
           "reviews": "판매자로켓",
+          "image": "images/ep16-1.jpg",
           "url": "https://link.coupang.com/a/jVf06CU6A8"
         },
         {
@@ -100,6 +105,7 @@
           "price": "18,900원",
           "unit": "15W · Qi 인증 · FOD 센서 · 8색 LED 앰비언트 · 온도보호 · 송풍구 클립 · USB-C",
           "reviews": "로켓배송",
+          "image": "images/ep16-2.jpg",
           "url": "https://link.coupang.com/a/jVfXR1lGzA"
         }
       ]
@@ -116,6 +122,7 @@
           "price": "17,860원",
           "unit": "0.7L · 최대 45ml/h · 3단 무드등 · USB-C 전원 · 130×130×104mm",
           "reviews": "로켓배송",
+          "image": "images/ep15-1.jpg",
           "url": "https://link.coupang.com/a/jU8fSAsQJo"
         },
         {
@@ -123,6 +130,7 @@
           "price": "23,690원",
           "unit": "4L · 최대 300ml/h · 최대 16시간 · 타이머 · 7색 무드등 · 상부급수",
           "reviews": "로켓배송",
+          "image": "images/ep15-2.jpg",
           "url": "https://link.coupang.com/a/jU8hFEHQ4q"
         }
       ]
@@ -139,6 +147,7 @@
           "price": "13,630원",
           "unit": "65W · C 2 + A 1 · 일반형 · 1.5m C to C 케이블 포함",
           "reviews": "로켓배송 · 동시 45W+18W급",
+          "image": "images/ep14-1.jpg",
           "url": "https://link.coupang.com/a/jTs5ln5fHg"
         },
         {
@@ -146,6 +155,7 @@
           "price": "19,900원",
           "unit": "65W · C 2 + A 1 · 접지형(3핀) · 100W LED 표시 케이블 세트",
           "reviews": "판매자로켓 · 누설전류 방지 · 옵션 구성 확인",
+          "image": "images/ep14-2.jpg",
           "url": "https://link.coupang.com/a/jTtiNXBEFU"
         }
       ]
@@ -162,6 +172,7 @@
           "price": "9,410원",
           "unit": "양면 발열 · C타입 충전 · 5000mAh",
           "reviews": "로켓배송 · 보조배터리 겸용",
+          "image": "images/ep13-1.jpg",
           "url": "https://link.coupang.com/a/jRO2cfF93I"
         },
         {
@@ -169,6 +180,7 @@
           "price": "15,000원",
           "unit": "마그네틱 결합 · 떼서 양손 사용 · C타입",
           "reviews": "로켓배송 · 6000mAh",
+          "image": "images/ep13-2.jpg",
           "url": "https://link.coupang.com/a/jROZXrBtOS"
         }
       ]
@@ -185,6 +197,7 @@
           "price": "12,900원",
           "unit": "최대 8,800회/분 · 절삭면적 13cm",
           "reviews": "로켓배송 · 건전지식",
+          "image": "images/ep12-1.jpg",
           "url": "https://link.coupang.com/a/jP9dIguBhI"
         },
         {
@@ -192,6 +205,7 @@
           "price": "16,290원",
           "unit": "C타입 충전 · 6중날",
           "reviews": "로켓배송 · LED 잔량 표시창",
+          "image": "images/ep12-2.jpg",
           "url": "https://link.coupang.com/a/jP9msiOM1s"
         }
       ]
@@ -208,6 +222,7 @@
           "price": "8,400원",
           "unit": "100ml당 210원",
           "reviews": "판매자배송 · 1L당 2,100원",
+          "image": "images/ep11-1.jpg",
           "url": "https://link.coupang.com/a/jO2VPdLXs4"
         },
         {
@@ -215,6 +230,7 @@
           "price": "12,650원",
           "unit": "100ml당 316원",
           "reviews": "로켓배송 · 1L당 3,163원",
+          "image": "images/ep11-2.jpg",
           "url": "https://link.coupang.com/a/jO2T7MoEBU"
         }
       ]
@@ -231,6 +247,7 @@
           "price": "5,490원",
           "unit": "100매당 572원",
           "reviews": "로켓배송 · 1롤 915원",
+          "image": "images/ep10-1.jpg",
           "url": "https://link.coupang.com/a/jOuzCKQqiG"
         },
         {
@@ -238,6 +255,7 @@
           "price": "7,000원",
           "unit": "100매당 1,250원",
           "reviews": "로켓배송 · 1롤 1,750원",
+          "image": "images/ep10-2.jpg",
           "url": "https://link.coupang.com/a/jOuAURjh0K"
         }
       ]
@@ -254,6 +272,7 @@
           "price": "9,990원",
           "unit": "100ml당 167원",
           "reviews": "로켓배송 · 1개 3,330원",
+          "image": "images/ep09-1.jpg",
           "url": "https://link.coupang.com/a/jNnEB8Q2zk"
         },
         {
@@ -261,6 +280,7 @@
           "price": "14,280원",
           "unit": "100ml당 476원",
           "reviews": "로켓배송 · 1개 4,760원",
+          "image": "images/ep09-2.jpg",
           "url": "https://link.coupang.com/a/jNnFZckpu8"
         }
       ]
@@ -277,6 +297,7 @@
           "price": "14,890원",
           "unit": "100g당 993원",
           "reviews": "판매자배송 · 1개 약 1,241원",
+          "image": "images/ep08-1.jpg",
           "url": "https://link.coupang.com/a/jMPwC6O2Mu"
         },
         {
@@ -284,6 +305,7 @@
           "price": "9,900원",
           "unit": "100g당 2,750원",
           "reviews": "로켓배송 · 1개 3,300원",
+          "image": "images/ep08-2.jpg",
           "url": "https://link.coupang.com/a/jMPuXKW6yO"
         }
       ]
