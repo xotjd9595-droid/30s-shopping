@@ -13,6 +13,29 @@
   },
   "episodes": [
     {
+      "id": 18,
+      "title": "무선 미니 청소기 (디에스가추몰 YQ-669 스틱·핸디 2in1 vs 프리라벨 LS-3000 에어건 겸용)",
+      "checked": "2027-01-02",
+      "hook": "16,690원 vs 26,900원 (10,210원 차이 · 둘 다 로켓배송)",
+      "shorts": "https://youtube.com/shorts/Cd2h1W2APl8",
+      "items": [
+        {
+          "name": "디에스가추몰 충전식 무선 멀티 핸디 청소기 강력 흡입 초경량 진공청소기, YQ-669, 화이트",
+          "price": "16,690원",
+          "unit": "스틱·핸디 2in1 · 흡입력 15,000Pa · 50W · 900g · 워셔블 HEPA 필터 · 흡입 전용",
+          "reviews": "로켓배송",
+          "url": "https://link.coupang.com/a/jYsyYQJLUa"
+        },
+        {
+          "name": "프리라벨 무선 차량용 진공 청소기 에어건, 블랙, LS-3000",
+          "price": "26,900원",
+          "unit": "에어건 겸용(최대 풍속 47.9m/s) · 흡입력 5,500Pa · 60W · 356g · 2,000mAh×2 · 최대 30분 · USB C타입 충전",
+          "reviews": "로켓배송",
+          "url": "https://link.coupang.com/a/jYsG4kFK9c"
+        }
+      ]
+    },
+    {
       "id": 17,
       "title": "10000mAh 보조배터리 (팬톤 PGB-20 일체형 케이블 vs 로랜텍 WS-T159P 맥세이프 스탠드)",
       "checked": "2027-01-01",
