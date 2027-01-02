@@ -13,6 +13,29 @@
   },
   "episodes": [
     {
+      "id": 19,
+      "title": "C타입 멀티허브 (애니포트 5in1 AP-TC51PH vs 코드웨이 8포트 LA7108A)",
+      "checked": "2027-01-02",
+      "hook": "11,570원 vs 37,000원 (25,430원 차이 · 둘 다 로켓배송)",
+      "shorts": "https://youtube.com/shorts/1HCYhLsG_3A",
+      "items": [
+        {
+          "name": "애니포트 5포트 USB3.0 멀티허브 C타입 AP-TC51PH, 혼합색상, 1개",
+          "price": "11,570원",
+          "unit": "HDMI 4K · USB-C PD 100W · USB-A 3.0 5Gbps 1개 + USB 2.0 2개 · 알루미늄 · 10cm 일체형 케이블",
+          "reviews": "로켓배송",
+          "url": "https://link.coupang.com/a/jY0ATacMs8"
+        },
+        {
+          "name": "코드웨이 8포트 USB C타입 노트북 멀티허브, 그레이, 1개 (LA7108A)",
+          "price": "37,000원",
+          "unit": "HDMI 2.0 4K 60Hz · 기가비트 랜 1Gbps · SD/microSD · USB-A 3.0 5Gbps×3 · PD 100W(노트북 87W) · 80g",
+          "reviews": "로켓배송",
+          "url": "https://link.coupang.com/a/jY0DsWrSlU"
+        }
+      ]
+    },
+    {
       "id": 18,
       "title": "무선 미니 청소기 (디에스가추몰 YQ-669 스틱·핸디 2in1 vs 프리라벨 LS-3000 에어건 겸용)",
       "checked": "2027-01-02",
